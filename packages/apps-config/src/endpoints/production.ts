@@ -156,10 +156,6 @@ export const prodChains: Omit<EndpointOption, 'teleport'>[] = [
       name: 'Amforc',
       url: 'wss://bulletin.rpc.amforc.com'
     }, {
-      isAvailable: true,
-      name: 'Interweb',
-      url: 'wss://rpc.interweb-it.com/bulletin'
-    }, {
       isAvailable: false,
       name: 'TurboFlakes',
       url: 'wss://bulletin.rpc.turboflakes.io'
